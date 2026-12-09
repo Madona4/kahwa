@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "858727155829",
+    "project_id": "kahwa-a236d",
+    "storage_bucket": "kahwa-a236d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858727155829:android:261f35db9ff2d17822103c",
+        "android_client_info": {
+          "package_name": "com.example.kahwa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoT3KIhEKZZqMy-_AH6Ht8g50dho8QPCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858727155829:android:17a371891ef3078522103c",
+        "android_client_info": {
+          "package_name": "com.example.kahwa.owner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoT3KIhEKZZqMy-_AH6Ht8g50dho8QPCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858727155829:android:11c60dfba28832b422103c",
+        "android_client_info": {
+          "package_name": "com.example.kahwa.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoT3KIhEKZZqMy-_AH6Ht8g50dho8QPCw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

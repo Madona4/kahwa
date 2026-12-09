@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "App - User",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_user.dart",
+      "args": ["--flavor", "user"]
+    },
+    {
+      "name": "App - Owner",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main_owner.dart",
+      "args": ["--flavor", "owner"]
+    }
+  ]
+}
