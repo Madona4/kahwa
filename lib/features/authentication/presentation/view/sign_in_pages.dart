@@ -1,6 +1,7 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:kahwa/features/authentication/presentation/view/main_screen.dart';
 import 'package:kahwa/features/authentication/presentation/view/widget/app_colors.dart';
 import 'package:kahwa/features/authentication/presentation/view/widget/auth_form_section.dart';
 import 'package:kahwa/features/authentication/presentation/view/widget/auth_header.dart';
@@ -32,7 +33,7 @@ class _SignInPagesState extends State<SignInPages> {
             if (state is AuthSuccess) {
               Navigator.pushReplacement(
                 context,
-                MaterialPageRoute(builder: (_) => const CoffeesView()),
+                MaterialPageRoute(builder: (_) => const MainScreen()),
               );
             } else if (state is AuthError) {
               ScaffoldMessenger.of(context).showSnackBar(
