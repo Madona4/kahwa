@@ -23,7 +23,7 @@ class AuthHeader extends StatelessWidget {
             ),
           ),
           padding: EdgeInsets.only(
-            top: topPadding + 40,
+            top: topPadding + 35,
             left: 26,
             right: 26,
           ),
@@ -48,7 +48,7 @@ class AuthHeader extends StatelessWidget {
                   letterSpacing: 6,
                 ),
               ),
-              SizedBox(height: 18),
+              SizedBox(height: 5),
               Text(
                 'Welcome back! Login to continue',
                 style: TextStyle(
