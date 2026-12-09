@@ -56,10 +56,21 @@ class _OwnerOrdersViewState extends State<OwnerOrdersView> {
         body: BlocBuilder<OrderCubit, OrderState>(
           bloc: getIt<OrderCubit>(),
           builder: (context, state) {
+            if (state is OrderFailure) {
+              return Center(child: Text(state.errMessage));
+            }
+
             if (state is! OrderSuccess) {
               return const Center(child: CircularProgressIndicator());
             }
             final orders = state.data;
+            if (orders.isEmpty) {
+              return const Center(
+                child: Text('No orders yet',
+                    style: TextStyle(fontSize: 16, color: Colors.black54)),
+              );
+            }
+
             return ListView.builder(
               padding: const EdgeInsets.all(12),
               itemCount: orders.length,

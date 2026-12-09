@@ -14,6 +14,7 @@ class _FavouritesViewState extends State<FavouritesView> {
     super.initState();
     getIt<CoffeeCubit>().getCoffee();
   }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -26,6 +27,9 @@ class _FavouritesViewState extends State<FavouritesView> {
       body: BlocBuilder<CoffeeCubit, CoffeeState>(
         bloc: getIt<CoffeeCubit>(),
         builder: (context, state) {
+          if (state is CoffeeFailure) {
+            return Center(child: Text(state.errMessage));
+          }
           if (state is! CoffeeSuccess) {
             return const Center(child: CircularProgressIndicator());
           }

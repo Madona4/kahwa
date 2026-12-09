@@ -43,10 +43,20 @@ class _OwnerCategoriesViewState extends State<OwnerCategoriesView> {
           create: (context) => getIt<CategoryCubit>()..getCategory(),
           child: BlocBuilder<CategoryCubit, CategoryState>(
             builder: (context, state) {
+              if (state is CategoryFailure) {
+                return Center(child: Text(state.errMessage));
+              }
+
               if (state is! CategorySuccess) {
                 return const Center(child: CircularProgressIndicator());
               }
               final orders = state.data;
+              if (orders.isEmpty) {
+                return const Center(
+                  child: Text('No categories yet',
+                      style: TextStyle(fontSize: 16, color: Colors.black54)),
+                );
+              }
               return ListView.builder(
                 padding: const EdgeInsets.all(12),
                 itemCount: orders.length,

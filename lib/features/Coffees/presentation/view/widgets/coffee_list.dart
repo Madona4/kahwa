@@ -16,6 +16,13 @@ class CoffeeList extends StatelessWidget {
     return BlocBuilder<CoffeeCubit, CoffeeState>(
       builder: (context, state) {
         if (state is CoffeeSuccess) {
+          if (state.data.isEmpty) {
+            return const Center(
+              child: Text('No coffee yet',
+                  style: TextStyle(fontSize: 16, color: Colors.black54)),
+            );
+          }
+
           return GridView.builder(
             physics: const BouncingScrollPhysics(),
             itemCount: state.data.length,
