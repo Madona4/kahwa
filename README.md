@@ -6,13 +6,13 @@ This is my graduation project for the Flutter diploma.
 
 ## 📱 Screenshots
 
-|   Splash    | Sign In | Coffees | Favourites |
-|:-----------:| :---: | :---: | :---: |
-| ![Splash](screenshots/splash.png) | ![Sign In](screenshots/sign-in.png) | ![Coffees](screenshots/coffees.png) | ![Favourites](screenshots/4-favourites.png) |
+|   Splash    |   Sign In    | Coffees | Favourites |
+|:-----------:|:------------:| :---: | :---: |
+| ![Splash](screenshots/splash.png) | ![Sign In](screenshots/sign-in.png) | ![Coffees](screenshots/coffees.png) | ![Favourites](screenshots/favourites.png) |
 
 | Cart | Owner Orders | Add Coffee | Categories |
 | :---: | :---: | :---: | :---: |
-| ![Cart](screenshots/5-cart.png) | ![Owner Orders](screenshots/6-owner-orders.png) | ![Add Coffee](screenshots/7-owner-add-coffee.png) | ![Categories](screenshots/8-owner-categories.png) |
+| ![Cart](screenshots/cart.png) | ![Owner Orders](screenshots/owner-orders.png) | ![Add Coffee](screenshots/owner-add-coffee.png) | ![Categories](screenshots/owner-categories.png) |
 
 ## ✨ Features
 
