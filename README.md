@@ -10,9 +10,9 @@ This is my graduation project for the Flutter diploma.
 |:-----------:|:------------:| :---: | :---: |
 | ![Splash](screenshots/splash.png) | ![Sign In](screenshots/sign-in.png) | ![Coffees](screenshots/coffees.png) | ![Favourites](screenshots/favourites.png) |
 
-| Cart | Owner Orders | Add Coffee | Categories |
-| :---: | :---: | :---: | :---: |
-| ![Cart](screenshots/cart.png) | ![Owner Orders](screenshots/owner-orders.png) | ![Add Coffee](screenshots/owner-add-coffee.png) | ![Categories](screenshots/owner-categories.png) |
+| Cart | Owner Orders |   Add Coffee    | Categories |
+| :---: | :---: |:---------------:| :---: |
+| ![Cart](screenshots/cart.png) | ![Owner Orders](screenshots/owner_orders.png) | ![Add Coffee](screenshots/owner_add_coffee.png) | ![Categories](screenshots/owner-categories.png) |
 
 ## ✨ Features
 
